@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Larissa Rocha - Desenvolvedora Web</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">Larissa Rocha</a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Larissa Rocha</h1>
+                <h2>Desenvolvedora Web & Estudante de <span class="highlight">Ciência da Computação</span></h2>
+                <p>Tenho 24 anos, atualmente cursando Técnica em Desenvolvimento de Sistemas e Ciência da Computação. Apaixonada por criar soluções digitais elegantes, funcionais e inovadoras.</p>
+                
+                <div class="social-links">
+                    <a href="https://github.com/Larissarocha705" target="_blank" id="githubLink">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/larissa-rocha-85246132b/" target="_blank" id="linkedinLink">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+                
+                <a href="#projects" class="btn">
+                    <i class="fas fa-code"></i> Ver Projetos
+                </a>
+            </div>
+            
+            <div class="hero-image">
+                <img src="./imgs/minha_foto.jpeg" alt="Foto de perfil Larissa Rocha" id="profileImage">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Sou uma desenvolvedora web em formação técnica em Desenvolvimento de Sistemas e cursando Ciência da Computação. Busco constantemente aprimorar meus conhecimentos em tecnologia e desenvolvimento de software.</p>
+                    <p>Minha experiência inclui desenvolvimento front-end inicial o back-end, com foco especial em criar interfaces modernas, responsivas e acessíveis. Tenho conhecimentos em HTML5, CSS3, JavaScript, C, Node.js, Python e bancos de dados relacionais.</p>
+                    <p>Como estudante de Ciência da Computação, tenho a oportunidade de aprofundar meus conhecimentos em algoritmos, estruturas de dados, inteligência artificial e outras áreas fundamentais da computação.</p>
+                    <p>Estou sempre em busca de novos desafios e oportunidades para aplicar meus conhecimentos em projetos reais, contribuindo com soluções inovadoras, eficientes e visualmente atraentes.</p>
+                </div>
+                
+                <div class="skills">
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>HTML5 / CSS3</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>JavaScript</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 88%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>C</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Node.js</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Python</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Meus Projetos</h2>
+
+            <div class="projects-grid" id="projectsGrid">
+            <a href=""><img src="./imgs/formulario-simples.png" alt="" width="600" height="400"></a>
+            <a href="https://larissarocha705.github.io/landingPage_eletric/"><img src="./imgs/landing-page.png" alt="" width="600" height="400"></a>
+            <a href="https://larissarocha705.github.io/p-gina-de-login-/"><img src="./imgs/pagina-de-login.png" alt="" width="600" height="400"></a>
+            <a href="https://larissarocha705.github.io/registration-form/"><img src="./imgs/planner.png" alt="" width="600" height="400"></a>
+            <a href="https://larissarocha705.github.io/jogo-de-adivinhacao/"></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p id="emailText">larissa_rocha@outlook.com</p>
+                            <small>Respondo em até 24 horas</small>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Localização</h3>
+                            <p>Juiz de Fora, Brasil</p>
+                            <small>Disponível para oportunidades remotas</small>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Redes Sociais</h3>
+                            <div class="social-links">
+                                <a href="https://github.com/Larissarocha705" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/larissa-rocha-alves" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" class="form-control" placeholder="Seu nome" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="seu.email@exemplo.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Assunto</label>
+                            <input type="text" id="subject" class="form-control" placeholder="Sobre o que deseja conversar?" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensagem</label>
+                            <textarea id="message" class="form-control" placeholder="Descreva sua ideia ou proposta..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Larissa Rocha</div>
+                <div class="social-links">
+                    <a href="https://github.com/Larissarocha705" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/larissa-rocha-alves" target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2023 Larissa Rocha. Desenvolvido com paixão pela tecnologia. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
